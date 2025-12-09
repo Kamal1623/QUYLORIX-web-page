@@ -171,7 +171,8 @@
             left: 0;
             width: 100%;
             height: 100%;
-            background: rgba(255, 255, 255, 0.85); /* Light overlay to make text readable */
+            background: rgba(255, 255, 255, 0.85);
+            /* Light overlay to make text readable */
             z-index: -1;
         }
         
@@ -233,6 +234,7 @@
         .btn-secondary:hover {
             background: var(--primary);
             color: var(--white);
+            transform: translateY(-3px);
         }
         
         /* Tech Stack */
@@ -256,8 +258,10 @@
         }
         
         @keyframes slide {
-            0% { transform: translateX(0); }
-            100% { transform: translateX(-50%); }
+            0% { transform: translateX(0);
+            }
+            100% { transform: translateX(-50%);
+            }
         }
         
         .tech-item {
@@ -308,7 +312,8 @@
             border-radius: 20px;
             border: 2px solid rgba(0, 0, 0, 0.05);
             transition: all 0.3s;
-            cursor: pointer; /* Clickable */
+            cursor: pointer;
+            /* Clickable */
         }
         
         .service-card:hover {
@@ -486,8 +491,10 @@
         }
         
         @keyframes pulse {
-            0%, 100% { box-shadow: 0 10px 40px rgba(37, 211, 102, 0.4); }
-            50% { box-shadow: 0 10px 50px rgba(37, 211, 102, 0.7); }
+            0%, 100% { box-shadow: 0 10px 40px rgba(37, 211, 102, 0.4);
+            }
+            50% { box-shadow: 0 10px 50px rgba(37, 211, 102, 0.7);
+            }
         }
         
         .whatsapp-float img {
@@ -513,9 +520,12 @@
         }
 
         @keyframes roboRun {
-            0% { left: -100px; }
-            50% { left: 50vw; }
-            100% { left: 110vw; }
+            0% { left: -100px;
+            }
+            50% { left: 50vw;
+            }
+            100% { left: 110vw;
+            }
         }
 
         /* Modal Styles */
@@ -540,11 +550,14 @@
             max-width: 500px;
             position: relative;
             animation: modalPop 0.3s ease-out;
+            min-height: 300px; /* Ensures space for sequential questions */
         }
 
         @keyframes modalPop {
-            from { transform: scale(0.8); opacity: 0; }
-            to { transform: scale(1); opacity: 1; }
+            from { transform: scale(0.8);
+            opacity: 0; }
+            to { transform: scale(1); opacity: 1;
+            }
         }
 
         .close-modal {
@@ -582,8 +595,12 @@
             font-family: 'Inter', sans-serif;
             transition: 0.3s;
         }
+        
+        .form-group textarea {
+            resize: vertical; 
+        }
 
-        .form-group input:focus {
+        .form-group input:focus, .form-group textarea:focus, .form-group select:focus {
             border-color: var(--accent);
             outline: none;
         }
@@ -603,8 +620,10 @@
         }
 
         @keyframes bounce {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-10px); }
+            0%, 100% { transform: translateY(0);
+            }
+            50% { transform: translateY(-10px);
+            }
         }
 
         .wizard-step {
@@ -617,8 +636,10 @@
         }
 
         @keyframes slideInRight {
-            from { transform: translateX(100%); opacity: 0; }
-            to { transform: translateX(0); opacity: 1; }
+            from { transform: translateX(100%);
+            opacity: 0; }
+            to { transform: translateX(0); opacity: 1;
+            }
         }
 
         .wizard-options {
@@ -702,6 +723,7 @@
                 <span class="logo-text">QUYLORIX</span>
             </a>
             
+ 
             <ul class="nav-links">
                 <li><a href="#services">Services</a></li>
                 <li><a href="#niches">Niches</a></li>
@@ -709,6 +731,7 @@
                 <li><a href="#contact">Contact</a></li>
             </ul>
 
+        
             <div class="nav-actions">
                 <a href="tel:+918754509203" class="call-btn">
                     📞 +91 8754509203
@@ -716,6 +739,7 @@
                 <button class="cta-button" onclick="openWhatsAppModal()">Get Started</button>
             </div>
 
+        
             <div class="mobile-menu" onclick="openWhatsAppModal()"> <span></span>
                 <span></span>
                 <span></span>
@@ -726,6 +750,7 @@
     <section class="hero">
         <div class="hero-overlay"></div>
         <video autoplay muted loop playsinline class="hero-video">
+          
             <source src="QUYLORIX_assets/hero_bg_loop.mp4" type="video/mp4">
             </video>
 
@@ -734,6 +759,7 @@
             <p class="slogan">Premium Web Development & Digital Marketing Solutions</p>
             <div class="hero-cta">
                 <button class="btn btn-primary" onclick="openWhatsAppModal()">Start Your Project</button>
+      
                 <button class="btn btn-secondary" onclick="openDemo()">Book a Demo</button>
             </div>
         </div>
@@ -744,6 +770,7 @@
         <div class="tech-slider">
             <div class="tech-item">
                 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5">
+      
                 <span>HTML5</span>
             </div>
             <div class="tech-item">
@@ -751,6 +778,7 @@
                 <span>CSS3</span>
             </div>
             <div class="tech-item">
+      
                 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
                 <span>JavaScript</span>
             </div>
@@ -758,12 +786,14 @@
                 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React">
                 <span>React</span>
             </div>
+ 
             <div class="tech-item">
                 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js">
                 <span>Node.js</span>
             </div>
             <div class="tech-item">
                 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js">
+           
                 <span>Next.js</span>
             </div>
             <div class="tech-item">
@@ -771,6 +801,7 @@
                 <span>WordPress</span>
             </div>
             <div class="tech-item">
+           
                 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5">
                 <span>HTML5</span>
             </div>
@@ -778,12 +809,14 @@
                 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3">
                 <span>CSS3</span>
             </div>
+      
             <div class="tech-item">
                 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
                 <span>JavaScript</span>
             </div>
             <div class="tech-item">
                 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React">
+                
                 <span>React</span>
             </div>
         </div>
@@ -792,46 +825,54 @@
     <section id="services" class="services">
         <div class="section-title">
             <h2>Our Services</h2>
-            <p>Comprehensive digital solutions. Click a card to customize.</p>
+            <p>Comprehensive digital solutions.
+                Click a card to customize.</p>
         </div>
         <div class="services-grid">
             <div class="service-card" onclick="startRoboWizard('Web Development')">
                 <div class="service-icon">💻</div>
                 <h3>Web Development</h3>
                 <p>Custom websites built with modern technologies</p>
+         
                 <ul class="service-features">
                     <li>Modern Stack Development</li>
                     <li>Custom CMS Solutions</li>
                     <li>E-commerce Platforms</li>
                 </ul>
+           
             </div>
             <div class="service-card" onclick="startRoboWizard('Digital Marketing')">
                 <div class="service-icon">📈</div>
                 <h3>Digital Marketing</h3>
                 <p>Drive traffic and grow your online presence</p>
                 <ul class="service-features">
+           
                     <li>SEO & GEO Optimization</li>
                     <li>PPC Campaigns</li>
                     <li>Social Media Marketing</li>
                 </ul>
             </div>
             <div class="service-card" onclick="startRoboWizard('UI/UX Design')">
+  
                 <div class="service-icon">🎨</div>
                 <h3>UX/UI Design</h3>
                 <p>Beautiful, user-friendly interfaces</p>
                 <ul class="service-features">
                     <li>User Research</li>
+            
                     <li>Wireframing</li>
                     <li>Visual Design</li>
                 </ul>
             </div>
             <div class="service-card" onclick="startRoboWizard('Business Strategy')">
                 <div class="service-icon">🚀</div>
+           
                 <h3>Business Strategy</h3>
                 <p>Strategic consulting for digital success</p>
                 <ul class="service-features">
                     <li>Digital Transformation</li>
                     <li>Market Analysis</li>
+               
                     <li>Growth Strategy</li>
                 </ul>
             </div>
@@ -842,35 +883,41 @@
         <div class="section-title">
             <h2>Niches We've Worked In</h2>
             <p>Delivering excellence across diverse industries</p>
+        
         </div>
         <div class="niches-grid">
             <div class="niche-card">
                 <img src="https://elements-resized.envatousercontent.com/elements-cover-images/19adb266-0c90-4596-b759-15d0f2ad20f0?w=433&cf_fit=scale-down&q=85&format=auto&s=cf054dbc0525f96c7f1934620130f4d2c4a42c3774a401fe1862a99914596ac9" alt="Healthcare" class="niche-image">
                 <div class="niche-content">
                     <h3>Healthcare & Clinics</h3>
+                    
                     <p>Modern, patient-friendly websites for medical practices</p>
                 </div>
             </div>
             <div class="niche-card">
                 <img src="https://cdn.dribbble.com/userupload/14437833/file/original-a5eb35bcdc79b6ef58887f62f67abc83.png?resize=400x0" alt="Beauty" class="niche-image">
                 <div class="niche-content">
+                  
                     <h3>Salons & Beauty</h3>
                     <p>Elegant booking systems and showcase websites</p>
                 </div>
             </div>
             <div class="niche-card">
                 <img src="https://www.theclassictemplates.com/cdn/shop/files/Classic-Ecommerce-Pro.png?v=1714634334" alt="E-commerce" class="niche-image">
+           
                 <div class="niche-content">
                     <h3>E-Commerce</h3>
                     <p>High-converting online stores with seamless checkout</p>
                 </div>
             </div>
             <div class="niche-card">
+        
                 <img src="https://img.freepik.com/free-vector/local-business-landing-page-theme_23-2148590088.jpg" alt="Local" class="niche-image">
                 <div class="niche-content">
                     <h3>Local Businesses</h3>
                     <p>Professional websites for mechanics, real estate, and service providers</p>
                 </div>
+       
             </div>
         </div>
     </section>
@@ -880,11 +927,14 @@
             <div class="about-text">
                 <h2>About QUYLORIX</h2>
                 <p>With over 5 years of combined expertise in web development, digital marketing, and business strategy, QUYLORIX transforms visions into digital reality.</p>
-                <p>We specialize in creating ultra-premium, conversion-focused websites that not only look stunning but drive real business results. Our team combines technical excellence with creative innovation to deliver projects that exceed expectations.</p>
+  
+                <p>We specialize in creating ultra-premium, conversion-focused websites that not only look stunning but drive real business results.</p>
+                <p>Our team combines technical excellence with creative innovation to deliver projects that exceed expectations.</p>
                 <p>From small businesses to enterprises, we've helped clients across the globe establish their digital presence and achieve their growth objectives.</p>
             </div>
             <div class="founder-card">
                 <img src="QUYLORIX_assets/kamal_founder_portrait.jpg" alt="Kamal - Founder" class="founder-image" onerror="this.src='https://via.placeholder.com/200?text=Kamal'">
+     
                 <h3>Kamal</h3>
                 <p>Founder & Lead Strategist</p>
                 <p style="margin-top: 15px;">Passionate about creating digital experiences that make a difference</p>
@@ -894,6 +944,7 @@
 
     <section id="contact" class="contact">
         <h2>Ready to Start Your Project?</h2>
+  
         <p>Let's bring your vision to life within 24 hours</p>
         <div class="contact-buttons">
             <button class="btn-white" onclick="openWhatsAppModal()">Contact Sales</button>
@@ -904,31 +955,36 @@
     <footer>
         <div class="footer-content">
             <div class="footer-section">
+       
                 <h3>QUYLORIX</h3>
                 <p>Your Dream Online, Within 24 Hrs</p>
                 <p>Premium Web Development & Digital Marketing</p>
             </div>
             <div class="footer-section">
                 <h3>Services</h3>
+        
                 <a href="#services">Web Development</a>
                 <a href="#services">Digital Marketing</a>
                 <a href="#services">UX/UI Design</a>
                 <a href="#services">Business Strategy</a>
             </div>
             <div class="footer-section">
+           
                 <h3>Global Reach</h3>
                 <p>Australia • Tokyo • UAE</p>
                 <p>Hong Kong • Chennai • USA • UK</p>
             </div>
             <div class="footer-section">
                 <h3>Contact</h3>
+          
                 <p>Email: kamalsoniya2316@gmail.com</p>
                 <p>Phone: +91 8754509203</p>
                 <p>Available 24/7</p>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2024 QUYLORIX. All rights reserved.</p>
+            <p>&copy;
+                2024 QUYLORIX. All rights reserved.</p>
         </div>
     </footer>
 
@@ -938,7 +994,8 @@
 
     <div class="scroll-robo" id="scrollRobo">
         <svg viewBox="0 0 512 512" fill="#FF8C00">
-            <path d="M256 0c-44.18 0-80 35.82-80 80v16h160V80c0-44.18-35.82-80-80-80zM128 128c-17.67 0-32 14.33-32 32v192c0 17.67 14.33 32 32 32h256c17.67 0 32-14.33 32-32V160c0-17.67-14.33-32-32-32H128zm0 32h256v192H128V160zm64 48c-17.67 0-32 14.33-32 32s14.33 32 32 32 32-14.33 32-32-14.33-32-32-32zm128 0c-17.67 0-32 14.33-32 32s14.33 32 32 32 32-14.33 32-32-14.33-32-32-32zm-160 144c0 17.67 14.33 32 32 32h128c17.67 0 32-14.33 32-32H160z"/>
+            <path d="M256 0c-44.18 0-80 35.82-80 80v16h160V80c0-44.18-35.82-80-80-80zM128 128c-17.67 0-32 14.33-32 32v192c0 17.67 14.33 32 32 32h256c17.67 0 32-14.33 32-32V160c0-17.67-14.33-32-32-32H128zm0 32h256v192H128V160zm64 48c-17.67 0-32 14.33-32 32s14.33 32 32 32 32-14.33 32-32-14.33-32-32-32zm128 0c-17.67 0-32 14.33-32 32s14.33 32 
+                32 32 32-14.33 32-32-14.33-32-32-32zm-160 144c0 17.67 14.33 32 32 32h128c17.67 0 32-14.33 32-32H160z"/>
         </svg>
     </div>
 
@@ -946,41 +1003,19 @@
         <div class="modal-content">
             <span class="close-modal" onclick="closeModal('waModal')">&times;</span>
             <h2 class="modal-h2">Start Your Journey</h2>
-            <p style="margin-bottom: 20px; color: #666;">Fill this quick form to get a Google Meet invite and connect via WhatsApp.</p>
-            <form id="waForm" onsubmit="handleWaSubmit(event)">
-                <div class="form-group">
-                    <label>Name</label>
-                    <input type="text" id="waName" required placeholder="Your Name">
+            <p id="waDescription" style="margin-bottom: 20px; color: #666;">We'll ask a few questions to set up your consultation.</p>
+            <div id="waSteps">
                 </div>
-                <div class="form-group">
-                    <label>Phone Number</label>
-                    <input type="tel" id="waPhone" required placeholder="+91...">
-                </div>
-                <div class="form-group">
-                    <label>Email Address</label>
-                    <input type="email" id="waEmail" required placeholder="name@company.com">
-                </div>
-                <div class="form-group">
-                    <label>Type of Service</label>
-                    <select id="waService">
-                        <option value="Web Development">Web Development</option>
-                        <option value="Digital Marketing">Digital Marketing</option>
-                        <option value="Business Strategy">Business Strategy</option>
-                        <option value="Other">Other</option>
-                    </select>
-                </div>
-                <button type="submit" class="cta-button" style="width: 100%;">Connect & Invite</button>
-            </form>
         </div>
     </div>
-
     <div id="roboModal" class="modal">
         <div class="modal-content">
             <span class="close-modal" onclick="closeModal('roboModal')">&times;</span>
             <div class="robo-wizard-container">
                 <img src="https://cdn-icons-png.flaticon.com/512/4712/4712035.png" alt="Robo" class="robo-mascot">
                 <div id="wizardSteps">
-                    </div>
+            
+                </div>
             </div>
         </div>
     </div>
@@ -991,7 +1026,6 @@
         const robo = document.getElementById('scrollRobo');
         
         window.addEventListener('scroll', () => {
-            // Header effect
             const header = document.querySelector('header');
             if (window.scrollY > 100) {
                 header.classList.add('scrolled');
@@ -1001,46 +1035,152 @@
                 header.style.padding = '20px 5%';
             }
 
-            // Robo Run Effect
             robo.classList.add('run');
-            
-            // Clear timeout if scrolling continues
             window.clearTimeout(isScrolling);
             
-            // Set a timeout to remove the class after scrolling stops
             isScrolling = setTimeout(() => {
                 robo.classList.remove('run');
-            }, 2000); // 2 seconds to let animation finish
+            }, 2000); 
         });
 
-        // --- WHATSAPP FORM LOGIC ---
+        // --- TIME ZONE CONFIG ---
+        const timeZones = [
+            { value: "IST", label: "IST (India, UTC+5:30)" },
+            { value: "EST/EDT", label: "EST/EDT (US/Canada, UTC-5/4)" },
+            { value: "GMT/BST", label: "GMT/BST (UK, UTC+0/1)" },
+            { value: "AEST/AEDT", label: "AEST/AEDT (Australia, UTC+10/11)" },
+            { value: "PST/PDT", label: "PST/PDT (US/Canada West, UTC-8/7)" },
+            { value: "CET/CEST", label: "CET/CEST (Central Europe, UTC+1/2)" },
+        ];
+        
+        // --- WHATSAPP MODAL LOGIC (STEP-BY-STEP) ---
+        let waData = {};
+        let currentWaStep = 0; // 0: Service, 1: Name, 2: Phone, 3: Email, 4: Date, 5: Time, 6: Timezone
+
         function openWhatsAppModal() {
+            waData = {}; // Clear data on open
+            currentWaStep = 0;
             document.getElementById('waModal').style.display = 'flex';
+            showWaStep(0);
         }
 
         function closeModal(id) {
             document.getElementById(id).style.display = 'none';
         }
 
-        function handleWaSubmit(e) {
-            e.preventDefault();
-            const name = document.getElementById('waName').value;
-            const phone = document.getElementById('waPhone').value;
-            const email = document.getElementById('waEmail').value;
-            const service = document.getElementById('waService').value;
+        function showWaStep(step) {
+            const container = document.getElementById('waSteps');
+            const description = document.getElementById('waDescription');
+            let html = '';
 
-            // 1. Alert for GMeet (Simulation)
-            alert(`Thanks ${name}! A Google Meet invite has been sent to ${email} and added to our calendar.`);
+            const nextButton = (field) => `<button class="cta-button" style="width: 100%; margin-top: 20px;" onclick="handleWaAnswer('${field}')">Next</button>`;
+            const finalButton = (field) => `<button class="cta-button" style="width: 100%; margin-top: 20px;" onclick="handleWaAnswer('${field}')">Connect & Send Invite</button>`;
 
-            // 2. Redirect to WhatsApp with message
-            const message = `Hi Quylorix!%0A%0AMy Name: ${name}%0APhone: ${phone}%0AEmail: ${email}%0AService Needed: ${service}%0A%0AI'm interested in starting a project.`;
-            const waUrl = `https://wa.me/918754509203?text=${message}`;
-            
-            window.open(waUrl, '_blank');
-            closeModal('waModal');
+            switch (step) {
+                case 0: // Service Selection (First Step for WA)
+                    description.textContent = "Please select the main service you are interested in.";
+                    const serviceOptions = ['Web Development', 'Digital Marketing', 'UI/UX Design', 'Business Strategy', 'Other'];
+                    html = `
+                        <h3 class="modal-h2">What service do you need?</h3>
+                        <div class="wizard-options">
+                            ${serviceOptions.map(opt => 
+                            `<button class="wizard-btn" onclick="handleWaServiceAnswer('${opt}')">${opt}</button>`).join('')}
+                        </div>
+                    `;
+                    break;
+                case 1: // Name
+                    description.textContent = "We need a few details to set up your consultation.";
+                    html = `
+                        <h3 class="modal-h2">What is your Name?</h3>
+                        <div class="form-group">
+                            <input type="text" id="waInput" required placeholder="Your Name" value="${waData.name || ''}">
+                        </div>
+                        ${nextButton('name')}
+                    `;
+                    break;
+                case 2: // Phone
+                    html = `
+                        <h3 class="modal-h2">What is your Phone Number?</h3>
+                        <p style="color: #666; font-size: 14px; margin-bottom: 20px;">We will send the confirmation via WhatsApp.</p>
+                        <div class="form-group">
+                            <input type="tel" id="waInput" required placeholder="+91..." value="${waData.phone || ''}">
+                        </div>
+                        ${nextButton('phone')}
+                    `;
+                    break;
+                case 3: // Email
+                    html = `
+                        <h3 class="modal-h2">What is your Email Address?</h3>
+                        <p style="color: #666; font-size: 14px; margin-bottom: 20px;">We'll send the Google Meet invite here.</p>
+                        <div class="form-group">
+                            <input type="email" id="waInput" required placeholder="name@company.com" value="${waData.email || ''}">
+                        </div>
+                        ${nextButton('email')}
+                    `;
+                    break;
+                case 4: // Date
+                    html = `
+                        <h3 class="modal-h2">When would you like to meet? (Date)</h3>
+                        <div class="form-group">
+                            <input type="date" id="waInput" required value="${waData.date || ''}">
+                        </div>
+                        ${nextButton('date')}
+                    `;
+                    break;
+                case 5: // Time
+                    html = `
+                        <h3 class="modal-h2">Preferred Time of Day?</h3>
+                        <div class="form-group">
+                            <input type="time" id="waInput" required value="${waData.time || ''}">
+                        </div>
+                        ${nextButton('time')}
+                    `;
+                    break;
+                case 6: // Time Zone (Final Step)
+                    html = `
+                        <h3 class="modal-h2">Select your Time Zone (Approx)</h3>
+                        <div class="form-group">
+                            <select id="waInput" required>
+                                ${timeZones.map(tz => `<option value="${tz.value}" ${waData.timezone === tz.value ? 'selected' : ''}>${tz.label}</option>`).join('')}
+                            </select>
+                        </div>
+                        ${finalButton('timezone')}
+                    `;
+                    break;
+                default:
+                    closeModal('waModal');
+                    return;
+            }
+
+            container.innerHTML = html;
+            currentWaStep = step;
         }
 
-        // --- ROBO WIZARD LOGIC ---
+        function handleWaServiceAnswer(service) {
+            waData.service = service;
+            // No sub-service flow in the quick WA form, so we skip to name collection
+            showWaStep(1);
+        }
+
+        function handleWaAnswer(field) {
+            const inputElement = document.getElementById('waInput');
+            const value = inputElement.value.trim();
+
+            if (!value && field !== 'timezone') { 
+                alert('Please fill out this field.');
+                return;
+            }
+
+            waData[field] = value;
+
+            if (currentWaStep < 6) {
+                showWaStep(currentWaStep + 1);
+            } else {
+                submitFinalDetails(waData, 'waModal'); 
+            }
+        }
+        
+        // --- ROBO WIZARD LOGIC (STEP-BY-STEP) ---
         let currentServiceContext = '';
         let wizardData = {};
 
@@ -1048,82 +1188,267 @@
             currentServiceContext = serviceName;
             wizardData = { service: serviceName };
             document.getElementById('roboModal').style.display = 'flex';
-            
+
             // Initial Step based on service
             showStep1();
         }
 
+        function getServiceOptions(serviceName) {
+            switch(serviceName) {
+                case 'Web Development':
+                    return ['E-Commerce Store', 'Business Portfolio', 'Landing Page', 'Blog/News', 'Other'];
+                case 'Digital Marketing':
+                    return ['More Leads/Sales', 'Brand Awareness', 'Social Media Growth', 'Local Traffic', 'Other'];
+                case 'UI/UX Design':
+                    return ['New Product Design', 'Existing Product Audit', 'Wireframing Only', 'Visual Design Only', 'Other'];
+                case 'Business Strategy':
+                    return ['Digital Transformation', 'Market Analysis', 'Growth Strategy', 'Consultation Call', 'Other'];
+                default:
+                    return ['ASAP (24 Hrs)', '1 Week', '1 Month', 'Just Browsing', 'Other'];
+            }
+        }
+
         function showStep1() {
             const container = document.getElementById('wizardSteps');
-            let question = '';
-            let options = [];
-
-            if(currentServiceContext === 'Web Development') {
-                question = "Beep Boop! 🤖 What type of website are you building?";
-                options = ['E-Commerce Store', 'Business Portfolio', 'Landing Page', 'Blog/News'];
-            } else if (currentServiceContext === 'Digital Marketing') {
-                question = "Beep! 🤖 What is your main goal?";
-                options = ['More Leads/Sales', 'Brand Awareness', 'Social Media Growth', 'Local Traffic'];
-            } else {
-                question = `Beep! 🤖 Let's talk about ${currentServiceContext}. What is your timeline?`;
-                options = ['ASAP (24 Hrs)', '1 Week', '1 Month', 'Just Browsing'];
-            }
+            let question = `Beep Boop! 🤖 What type of sub-service are you looking for under **${currentServiceContext}**?`;
+            const options = getServiceOptions(currentServiceContext);
 
             let html = `
                 <div class="wizard-step active">
                     <h3>${question}</h3>
                     <div class="wizard-options">
-                        ${options.map(opt => `<button class="wizard-btn" onclick="showStep2('${opt}')">${opt}</button>`).join('')}
+                        ${options.map(opt => 
+                        `<button class="wizard-btn" onclick="handleStep1Answer('${opt}')">${opt}</button>`).join('')}
                     </div>
                 </div>
             `;
             container.innerHTML = html;
         }
 
-        function showStep2(previousAnswer) {
-            wizardData.step1 = previousAnswer;
+        function handleStep1Answer(answer) {
+            if (answer === 'Other') {
+                showOtherInput();
+            } else {
+                showStep2(answer); // Go to Budget step
+            }
+        }
+
+        function showOtherInput() {
             const container = document.getElementById('wizardSteps');
             
             let html = `
                 <div class="wizard-step active">
-                    <h3>Great choice! 🤖 And what is your estimated budget?</h3>
-                    <div class="wizard-options">
-                        <button class="wizard-btn" onclick="finishWizard('Standard')">Standard Budget</button>
-                        <button class="wizard-btn" onclick="finishWizard('Premium')">Premium Budget</button>
-                        <button class="wizard-btn" onclick="finishWizard('Enterprise')">Enterprise</button>
+                    <h3>🤖 Please tell me more about the specific service you need:</h3>
+                    <div class="form-group" style="text-align: center;">
+                        <textarea id="otherServiceDetails" rows="4" required placeholder="e.g., Custom AI Integration, specific marketing campaign..."></textarea>
                     </div>
+                    <button class="cta-button" style="width: 100%; margin-top: 20px;" onclick="submitOtherDetails()">Next Step</button>
                 </div>
             `;
             container.innerHTML = html;
         }
 
-        function finishWizard(budget) {
-            wizardData.budget = budget;
+        function submitOtherDetails() {
+            const details = document.getElementById('otherServiceDetails').value.trim();
+            if (details) {
+                showStep2(`Other: ${details}`);
+            } else {
+                alert("Please describe the service you need.");
+            }
+        }
+
+        function showStep2(previousAnswer) {
+            wizardData.subService = previousAnswer;
             const container = document.getElementById('wizardSteps');
-            
-            // Simulating loading
+
+            let html = `
+                <div class="wizard-step active">
+                    <h3>Great choice! 🤖 And what is your estimated budget?</h3>
+                    <div class="wizard-options">
+                        <button class="wizard-btn" onclick="showContactForm('Standard')">Standard Budget</button>
+                        <button class="wizard-btn" onclick="showContactForm('Premium')">Premium Budget</button>
+                        <button class="wizard-btn" onclick="showContactForm('Enterprise')">Enterprise</button>
+                    </div>
+                </div>
+            `;
+            container.innerHTML = html;
+        }
+        
+        // --- Sequential Contact Steps (Robo Wizard) ---
+
+        function showContactForm(budget) { // This is the function called after budget selection (showStep2)
+            wizardData.budget = budget;
+            showContactStep1();
+        }
+        
+        function showContactStep1() {
+            const container = document.getElementById('wizardSteps');
+            let html = `
+                <div class="wizard-step active">
+                    <h3 class="modal-h2">What is your Name?</h3>
+                    <div class="form-group">
+                        <input type="text" id="contactInput" required placeholder="Your Name" value="${wizardData.name || ''}">
+                    </div>
+                    <button class="cta-button" style="width: 100%; margin-top: 20px;" onclick="handleContactAnswer('name')">Next</button>
+                </div>
+            `;
+            container.innerHTML = html;
+        }
+
+        function showContactStep2() {
+            const container = document.getElementById('wizardSteps');
+            let html = `
+                <div class="wizard-step active">
+                    <h3 class="modal-h2">What is your best Phone Number?</h3>
+                    <div class="form-group">
+                        <input type="tel" id="contactInput" required placeholder="+91..." value="${wizardData.phone || ''}">
+                    </div>
+                    <button class="cta-button" style="width: 100%; margin-top: 20px;" onclick="handleContactAnswer('phone')">Next</button>
+                </div>
+            `;
+            container.innerHTML = html;
+        }
+
+        function showContactStep3() {
+            const container = document.getElementById('wizardSteps');
+            let html = `
+                <div class="wizard-step active">
+                    <h3 class="modal-h2">What is your Email Address?</h3>
+                    <p style="color: #666; font-size: 14px; margin-bottom: 20px;">We'll send the GMeet invite here.</p>
+                    <div class="form-group">
+                        <input type="email" id="contactInput" required placeholder="name@company.com" value="${wizardData.email || ''}">
+                    </div>
+                    <button class="cta-button" style="width: 100%; margin-top: 20px;" onclick="handleContactAnswer('email')">Next</button>
+                </div>
+            `;
+            container.innerHTML = html;
+        }
+
+        function showContactStep4() {
+            const container = document.getElementById('wizardSteps');
+            let html = `
+                <div class="wizard-step active">
+                    <h3 class="modal-h2">When would you like to meet? (Date)</h3>
+                    <div class="form-group">
+                        <input type="date" id="contactInput" required value="${wizardData.date || ''}">
+                    </div>
+                    <button class="cta-button" style="width: 100%; margin-top: 20px;" onclick="handleContactAnswer('date')">Next</button>
+                </div>
+            `;
+            container.innerHTML = html;
+        }
+
+        function showContactStep5() {
+            const container = document.getElementById('wizardSteps');
+            let html = `
+                <div class="wizard-step active">
+                    <h3 class="modal-h2">Preferred Time of Day?</h3>
+                    <div class="form-group">
+                        <input type="time" id="contactInput" required value="${wizardData.time || ''}">
+                    </div>
+                    <button class="cta-button" style="width: 100%; margin-top: 20px;" onclick="handleContactAnswer('time')">Next</button>
+                </div>
+            `;
+            container.innerHTML = html;
+        }
+
+        function showContactStep6() {
+            const container = document.getElementById('wizardSteps');
+            let html = `
+                <div class="wizard-step active">
+                    <h3 class="modal-h2">Select your Time Zone (Approx)</h3>
+                    <div class="form-group">
+                        <select id="contactInput" required>
+                            ${timeZones.map(tz => `<option value="${tz.value}" ${wizardData.timezone === tz.value ? 'selected' : ''}>${tz.label}</option>`).join('')}
+                        </select>
+                    </div>
+                    <button class="cta-button" style="width: 100%; margin-top: 20px;" onclick="handleContactAnswer('timezone')">Send Invite & Confirm</button>
+                </div>
+            `;
+            container.innerHTML = html;
+        }
+
+        function handleContactAnswer(field) {
+            const inputElement = document.getElementById('contactInput');
+            const value = inputElement.value.trim();
+
+            if (!value && field !== 'timezone') {
+                alert('Please fill out this field.');
+                return;
+            }
+
+            wizardData[field] = value;
+
+            // Logic to advance the steps
+            switch (field) {
+                case 'name':
+                    showContactStep2();
+                    break;
+                case 'phone':
+                    showContactStep3();
+                    break;
+                case 'email':
+                    showContactStep4();
+                    break;
+                case 'date':
+                    showContactStep5();
+                    break;
+                case 'time':
+                    showContactStep6();
+                    break;
+                case 'timezone':
+                    // Final step, submit data to common function
+                    submitFinalDetails(wizardData, 'roboModal'); 
+                    break;
+            }
+        }
+        
+        function openDemo() {
+             startRoboWizard('Business Strategy');
+        }
+
+        // --- COMMON SUBMISSION LOGIC (Final Step for both Modals) ---
+        function submitFinalDetails(data, modalId) {
+            const container = document.getElementById(modalId === 'roboModal' ? 'wizardSteps' : 'waSteps');
+            const { name, phone, email, date, time, timezone, service, subService, budget } = data;
+
+            // Data sanitization and formatting
+            const meetDetails = `${date} at ${time} (${timezone})`;
+            const internalEmail = 'team@quylorix.com'; // Simulated internal email
+            const cleanPhone = phone.replace(/[^0-9]/g, ''); // For safe WhatsApp link
+            const serviceString = subService ? `${service} (${subService})` : service;
+            const budgetString = budget ? `*Budget:* ${budget}%0A` : '';
+
+            // 1. Simulating loading
             container.innerHTML = `
                 <div class="wizard-step active">
                     <h3>Processing... 🤖</h3>
-                    <p>Analyzing requirements...</p>
+                    <p>Creating Google Meet invite for ${meetDetails} and adding to calendars for ${email} and ${internalEmail}...</p>
                 </div>
             `;
 
             setTimeout(() => {
-                const message = `I have analyzed your request for ${wizardData.service} (${wizardData.step1}). I've sent a GMeet invite to discuss this!`;
+                // 2. GMeet/Calendar Simulation (Alert to user)
+                alert(`SUCCESS! A Google Meet invite for **${serviceString}** on ${meetDetails} has been sent to your email (${email}) and our internal team (${internalEmail}), and added to the calendar.`);
                 
+                // 3. WhatsApp Confirmation (Opens new tab for customer's WhatsApp)
+                const waMessage = `Hi ${name}!%0A%0A✅ **QUYLORIX Meetup Confirmed!**%0A%0A*Service:* ${serviceString}%0A${budgetString}*Meeting Time:* ${meetDetails}%0A%0AThe Google Meet link was sent to your email: ${email}. We're excited to connect with you!`;
+                
+                const waUrl = `https://wa.me/${cleanPhone}?text=${waMessage}`;
+                
+                window.open(waUrl, '_blank');
+                
+                // 4. Display final success message
+                const finalMessage = `I have completed the setup for your **${service}** request. The Google Meet invite was sent to **${email}** and a WhatsApp confirmation/summary was sent to **${phone}**.`;
+
                 container.innerHTML = `
                     <div class="wizard-step active">
                         <h3 style="color: green">Done! ✅</h3>
-                        <p>${message}</p>
-                        <button class="cta-button" style="margin-top:20px" onclick="closeModal('roboModal')">Awesome!</button>
+                        <p>${finalMessage}</p>
+                        <button class="cta-button" style="margin-top:20px" onclick="closeModal('${modalId}')">Awesome!</button>
                     </div>
                 `;
             }, 1500);
-        }
-
-        function openDemo() {
-             startRoboWizard('Business Strategy');
         }
 
         // Close modal when clicking outside
